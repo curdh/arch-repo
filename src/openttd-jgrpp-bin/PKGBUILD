@@ -1,6 +1,6 @@
 _pkgname=openttd-jgrpp
 pkgname=openttd-jgrpp-bin
-pkgver=0.73.5
+pkgver=0.74.0
 pkgrel=1
 pkgdesc="Engine for running Transport Tycoon Deluxe with JGR's patch pack"
 arch=(x86_64)
@@ -28,7 +28,7 @@ source=(
     "${_release}.tar.xz::https://github.com/JGRennison/OpenTTD-patches/releases/download/jgrpp-${pkgver}/${_release}.tar.xz"
     "openttd.sh"
 )
-sha256sums=('2de4dc6fa93115ddc4c2ff58f6a70e78056e726a182d2f986a06c0f07227097d'
+sha256sums=('5611c9f639fc9ae29b4e4f98a6613af2270be3795fb7416546dc01fb9343f96e'
             '623e3cbe3c8786fbeef119ffdd22fa660cf1fdd9f8a21ba54c0da4d3db8f6b7a')
 
 package() {
