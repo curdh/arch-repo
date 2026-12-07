@@ -1,8 +1,8 @@
 pkgname=soh-bin
 _pkgname="soh"
-pkgver=9.3.1
+pkgver=9.3.2
 pkgrel=1
-_codename="Dewey-Bravo"
+_codename="Dewey-Charlie"
 _release="SoH-${_codename}"
 _appimage="${_release}.appimage"
 pkgdesc='An unofficial port of The Legend of Zelda Ocarina of Time for PC, Wii U, and Switch (Appimage)'
@@ -14,7 +14,7 @@ conflicts=('soh')
 provides=('soh')
 source=("${_appimage}::https://github.com/HarbourMasters/Shipwright/releases/download/${pkgver}/${_appimage}"
         "soh.sh")
-sha256sums=('e4bb775c9a0c3629ebac57e4b6ccba6d0b621d71ab201e9105aceef9141ad1f4'
+sha256sums=('47fd60f9b1b50be4382c811d6943b9bd29d666e4e07250dac70926c6fd1fd38c'
             '2f8281dfb7d240bafd69a664e0426cb140573c293259ab54d6c9768130b36c1c')
 options=(!strip !debug)
 
