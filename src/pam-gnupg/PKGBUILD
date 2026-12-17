@@ -1,7 +1,7 @@
 # Maintainer: Christoph Ruegge <mail@cxcs.de>
 pkgname=pam-gnupg
 pkgver=0.4
-pkgrel=1
+pkgrel=2
 pkgdesc="Unlock GnuPG keys on login"
 arch=('i686' 'x86_64')
 url="https://github.com/cruegge/pam-gnupg"
@@ -14,6 +14,7 @@ options=(!debug)
 build() {
   cd "$srcdir/pam-gnupg-$pkgver"
   ./autogen.sh
+  autoreconf -fiv
   ./configure --prefix=/usr --with-moduledir=/usr/lib/security --libexecdir="/usr/lib/$pkgname"
   make
 }
