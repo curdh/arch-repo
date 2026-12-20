@@ -1,6 +1,6 @@
 pkgbase = soh-bin
 	pkgdesc = An unofficial port of The Legend of Zelda Ocarina of Time for PC, Wii U, and Switch (Appimage)
-	pkgver = 9.3.2
+	pkgver = 9.3.3
 	pkgrel = 1
 	url = https://shipofharkinian.com/
 	arch = x86_64
@@ -11,9 +11,9 @@ pkgbase = soh-bin
 	conflicts = soh
 	options = !strip
 	options = !debug
-	source = SoH-Dewey-Charlie.appimage::https://github.com/HarbourMasters/Shipwright/releases/download/9.3.2/SoH-Dewey-Charlie.appimage
+	source = SoH-Dewey-Delta.appimage::https://github.com/HarbourMasters/Shipwright/releases/download/9.3.3/SoH-Dewey-Delta.appimage
 	source = soh.sh
-	sha256sums = 47fd60f9b1b50be4382c811d6943b9bd29d666e4e07250dac70926c6fd1fd38c
+	sha256sums = 31f2acdb490b4655c7de48238bd968ed5c45ec8bb998fce15355b606d37b1eb2
 	sha256sums = 2f8281dfb7d240bafd69a664e0426cb140573c293259ab54d6c9768130b36c1c
 
 pkgname = soh-bin
