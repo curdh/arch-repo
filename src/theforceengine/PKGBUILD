@@ -15,7 +15,7 @@ optdepends=('rtmidi: for external MIDI synthesizer support'
 makedepends=("cmake")
 options=(!debug)
 install="theforceengine.install"
-source=("TheForceEngine-$pkgver.tar.gz::https://github.com/TheForceEngine/TheForceEngine/archive/refs/tags/v$pkgver.tar.gz"
+source=("TheForceEngine-$pkgver.tar.gz::https://github.com/TheForceEngine/TheForceEngine/archive/refs/tags/v.$pkgver.tar.gz"
         "theforceengine.install")
 sha256sums=('a319745b2ec2ff799e3170b77d900d1f77ec2e7f451e534b74f33eb7d7705e8d'
             '5e1c92324e453a21b44d7252b44d8d0a2e057f75050f0387f6fc5b9edee4c023')
