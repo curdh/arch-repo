@@ -13,6 +13,7 @@ optdepends=('rtmidi: for external MIDI synthesizer support'
             'kdialog: display file dialogs using QT'
             'zenity: display file dialogs using GTK')
 makedepends=("cmake")
+options=(!debug)
 install="theforceengine.install"
 source=("TheForceEngine-$pkgver.tar.gz::https://github.com/TheForceEngine/TheForceEngine/archive/refs/tags/v$pkgver.tar.gz"
         "theforceengine.install")
