@@ -1,6 +1,6 @@
 pkgbase = theforceengine
 	pkgdesc = Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws.
-	pkgver = 1.22.420
+	pkgver = 1.30.100
 	pkgrel = 1
 	url = https://theforceengine.github.io/
 	install = theforceengine.install
@@ -15,9 +15,10 @@ pkgbase = theforceengine
 	optdepends = libvorbis: For Remastered Cutscene Support
 	optdepends = kdialog: display file dialogs using QT
 	optdepends = zenity: display file dialogs using GTK
-	source = TheForceEngine-1.22.420.tar.gz::https://github.com/TheForceEngine/TheForceEngine/archive/refs/tags/v1.22.420.tar.gz
+	options = !debug
+	source = TheForceEngine-1.30.100.tar.gz::https://github.com/TheForceEngine/TheForceEngine/archive/refs/tags/v.1.30.100.tar.gz
 	source = theforceengine.install
-	sha256sums = a319745b2ec2ff799e3170b77d900d1f77ec2e7f451e534b74f33eb7d7705e8d
+	sha256sums = ce92fc5b22edfdcb412fc7f55176b1d7106f18253aaf38353168d7505562f4ae
 	sha256sums = 5e1c92324e453a21b44d7252b44d8d0a2e057f75050f0387f6fc5b9edee4c023
 
 pkgname = theforceengine
